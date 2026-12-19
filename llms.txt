@@ -14,7 +14,7 @@
 
 ## Writing
 - [Done Collecting Credentials. Just Starting to Build.](https://edwrdsr.com/writing/done-collecting-credentials.md): Why hands-on proof of work outperforms slow certifications in AI security.
-- [Security Is the Bottleneck of the Agentic Economy](https://edwrdsr.com/#writing): Why deterministic containment gates enterprise agent adoption.
+- [Security Is the Bottleneck of the Agentic Economy](https://edwrdsr.com/writing/security-is-the-bottleneck.md): Why deterministic containment gates enterprise agent adoption.
 
 ## Links
 - [GitHub](https://github.com/edwrdsr): Code repositories and security tooling.
