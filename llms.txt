@@ -8,7 +8,7 @@
 - **Technical Stack:** Python, Linux, Git, OWASP LLM/Agentic Top 10, NIST AI RMF, OT/ICS Security.
 
 ## Engineering Projects (In Progress / Planned)
-- [MCP Security & Permission Auditor](https://edwrdsr.com/#work): Python CLI and GitHub Action scanning MCP configs for hardcoded secrets, excessive agency, and tool-description injection.
+- [MCP Security & Permission Auditor](https://github.com/edwrdsr/mcp-auditor): Python CLI and GitHub Action scanning MCP configs for hardcoded secrets, excessive agency, and tool-description injection.
 - [Grounded AI Vendor & Evidence Reviewer](https://edwrdsr.com/#work): Python and RAG tool evaluating vendor AI security documentation with strict JSON citations and insufficient-evidence guardrails.
 - [Automated Agent Red-Team & Regression Suite](https://edwrdsr.com/#work): CI/CD test harness running repeatable prompt injection and unauthorized tool-call tests against agent APIs.
 
