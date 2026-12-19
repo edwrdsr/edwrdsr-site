@@ -12,8 +12,8 @@
 - [Grounded AI Vendor & Evidence Reviewer](https://edwrdsr.com/#work): Python and RAG tool evaluating vendor AI security documentation with strict JSON citations and insufficient-evidence guardrails.
 - [Automated Agent Red-Team & Regression Suite](https://edwrdsr.com/#work): CI/CD test harness running repeatable prompt injection and unauthorized tool-call tests against agent APIs.
 
-## Writing (Drafting)
-- [Done Collecting Credentials. Just Starting to Build.](https://edwrdsr.com/#writing): Why hands-on proof of work outperforms slow certifications in AI security.
+## Writing
+- [Done Collecting Credentials. Just Starting to Build.](https://edwrdsr.com/writing/done-collecting-credentials.md): Why hands-on proof of work outperforms slow certifications in AI security.
 - [Security Is the Bottleneck of the Agentic Economy](https://edwrdsr.com/#writing): Why deterministic containment gates enterprise agent adoption.
 
 ## Links
