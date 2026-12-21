@@ -31,3 +31,26 @@ li { margin-bottom: 0.85rem; }
 a { color: inherit; text-underline-offset: 3px; }
 footer { margin-top: 3.5rem; padding-top: 1rem; border-top: 1px solid var(--border); font-size: 0.85rem; color: var(--muted); }
 footer a { margin-right: 1rem; }
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+li {
+  margin-bottom: 1.4rem;
+  color: #a1a1aa;
+}
+
+li a, li strong {
+  color: #f4f4f5;
+}
+
+section {
+  margin-top: 2.5rem;
+}
+
+.contact-note {
+  color: #a1a1aa;
+  margin: 0 0 1rem 0;
+}
