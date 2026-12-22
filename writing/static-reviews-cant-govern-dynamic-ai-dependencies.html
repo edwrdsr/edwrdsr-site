@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Static Reviews Can't Govern Dynamic AI Dependencies | Richard Edwards</title>
+  <meta name="description" content="Why third-party AI drift breaks annual security questionnaires and requires continuous, pipeline-based verification.">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <p><a href="/">&larr; Back to edwrdsr.com</a></p>
+
+  <article>
+    <h1>Static Reviews Can't Govern Dynamic AI Dependencies</h1>
+    <p class="subtitle">December 2026</p>
+
+    <p>Enterprise third-party risk management was built for static software. A team reviews a vendor during procurement, files a SOC 2 report, sends an annual security questionnaire, and moves on. That model assumes a vendor's architecture and risk profile stay roughly the same between renewals.</p>
+
+    <p>With AI, that assumption is dead. Vendors are shipping dynamic AI capabilities at software speed, while enterprise governance is still auditing them at ticket speed.</p>
+
+    <h2>The Capability Drift Problem</h2>
+
+    <p>Across enterprise SaaS, vendors are quietly bolting generative models and autonomous agents onto existing products mid-contract. Overnight, a standard workflow tool starts routing internal records to new model subprocessors, retaining prompts for training, or executing automated write actions across connected systems.</p>
+
+    <p>No new contract gets signed. No procurement ticket gets opened. Yet the data flow, subprocessor chain, and blast radius change immediately. A point-in-time security review completed six months ago is already obsolete.</p>
+
+    <h2>Ticket Speed vs. Deployment Speed</h2>
+
+    <p>Traditional governance runs on intake forms, spreadsheets, and bi-weekly review boards. Meanwhile, a business unit can toggle on a vendor's new AI assistant&mdash;or wire up an external integration&mdash;in thirty seconds.</p>
+
+    <p>When security review takes three weeks and deployment takes a click, teams do not wait. They route around the process. Governance stops acting as a control boundary and turns into administrative theater, leaving risk teams blind to what is actually running in production.</p>
+
+    <h2>Moving Governance Into the Pipeline</h2>
+
+    <p>Governing dynamic AI dependencies requires replacing periodic questionnaires with continuous, evidence-based verification:</p>
+
+    <ul>
+      <li><strong>Event-driven triggers:</strong> Re-evaluate a vendor automatically when it updates its AI terms, subprocessor list, or tool permissions&mdash;not once a year on a calendar.</li>
+      <li><strong>Structured evidence over self-attestation:</strong> Parse actual artifacts&mdash;SOC 2 addenda, model cards, and data-processing agreements&mdash;against a deterministic control checklist rather than trusting static "Yes/No" spreadsheets.</li>
+      <li><strong>Tiered friction:</strong> Automate baseline checks in the workflow and reserve human risk engineers for high-consequence integrations involving sensitive data or autonomous execution.</li>
+    </ul>
+
+    <h2>Defining Vendor AI Controls as Code</h2>
+
+    <p>In practice, this starts by translating static policy PDFs into machine-readable baselines that an automated pipeline can evaluate against vendor documentation:</p>
+
+<pre><code># vendor-ai-policy.yaml
+vendor_tier: critical
+controls:
+  training_opt_out: required
+  zero_data_retention: required
+  subprocessor_diff: alert_on_change
+  autonomous_write_access: hitl_required
+  evidence_sources:
+    - soc2_ai_addendum
+    - dpa_subprocessor_list</code></pre>
+
+    <p>When a vendor's trust center or subprocessor page changes, a lightweight pipeline diffs the update, extracts relevant clauses with strict citations, and only opens a human review ticket when a hard control fails.</p>
+
+    <p>Third-party AI is not a one-time procurement hurdle; it is a continuous dependency management problem. I am currently building an open-source <strong>Grounded AI Vendor &amp; Evidence Reviewer</strong> to automate this exact workflow. If your team is dealing with third-party AI drift and wants to wire deterministic checks into your TPRM pipeline, <a href="mailto:richard@edwrdsr.com">reach out</a>.</p>
+  </article>
+
+  <footer>
+    <a href="/">Home</a>
+    <a href="https://github.com/edwrdsr">GitHub</a>
+    <a href="mailto:richard@edwrdsr.com">richard@edwrdsr.com</a>
+  </footer>
+</body>
+</html>
