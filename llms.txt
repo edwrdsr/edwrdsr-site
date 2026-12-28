@@ -1,6 +1,6 @@
 # Richard Edwards (edwrdsr.com)
 
-> Richard Edwards (CISSP, MBA) is an AI Security, Governance, and Control Engineering practitioner with 8+ years of experience across enterprise GRC, defense (Lockheed Martin), and critical infrastructure (Ameren).
+> AI Security & Systems Engineering. Building deterministic guardrails, policy-as-code, and resilient architectures at the intersection of AI, security, and infrastructure.
 
 ## Profile
 - **Focus:** Deterministic security controls, third-party AI risk, and governance for autonomous agents.
