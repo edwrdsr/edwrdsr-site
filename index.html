@@ -5,7 +5,150 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Richard Edwards | AI Security &amp; Systems Engineering</title>
   <meta name="description" content="Engineering for the autonomous world: deterministic guardrails, resilient infrastructure, and verifiable control planes.">
-  <link rel="describedby" href="llms.txt">
+  <link rel="describedby" href="/llms.txt">
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #0f172a;
+      --tag-bg: #f3f4f6;
+      --tag-fg: #374151;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0f14;
+        --fg: #e5e7eb;
+        --muted: #9ca3af;
+        --border: #1f2937;
+        --accent: #f3f4f6;
+        --tag-bg: #1f2937;
+        --tag-fg: #d1d5db;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 3.5rem 1.25rem;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header,
+    main,
+    footer {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 2.75rem;
+      padding-bottom: 1.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      margin: 0 0 0.35rem;
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .role {
+      margin: 0 0 0.75rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .bio {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    section {
+      margin-bottom: 2.5rem;
+    }
+
+    h2 {
+      margin: 0 0 1rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    li {
+      margin-bottom: 1.25rem;
+      color: var(--muted);
+    }
+
+    li strong {
+      color: var(--fg);
+    }
+
+    a {
+      color: var(--fg);
+      text-decoration: underline;
+      text-decoration-color: var(--border);
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      text-decoration-color: var(--fg);
+    }
+
+    .tag {
+      display: inline-block;
+      margin-left: 0.45rem;
+      padding: 0.1rem 0.45rem;
+      border-radius: 4px;
+      background: var(--tag-bg);
+      color: var(--tag-fg);
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      vertical-align: middle;
+    }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .contact-note {
+      margin: 0 0 0.75rem;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+  </style>
 
   <script type="application/ld+json">
   {
@@ -13,16 +156,17 @@
     "@type": "Person",
     "name": "Richard Edwards",
     "url": "https://edwrdsr.com",
-    "jobTitle": "AI Security & Governance Practitioner",
-    "description": "Technical risk, AI governance, and security engineering practitioner with 8+ years across enterprise GRC, defense, and critical infrastructure.",
+    "jobTitle": "AI Security & Systems Engineering",
+    "description": "Engineering for the autonomous world: deterministic guardrails, resilient infrastructure, and verifiable control planes. 8+ years across technical risk, defense, and critical infrastructure.",
     "hasCredential": ["CISSP", "MBA (Washington University in St. Louis)"],
     "knowsAbout": [
       "AI Security",
-      "AI Governance",
+      "Control Planes",
+      "Deterministic Guardrails",
+      "Policy-as-Code",
       "Model Context Protocol (MCP)",
       "OWASP Top 10 for LLM & Agentic Applications",
       "NIST AI RMF",
-      "Enterprise Risk Management",
       "OT/ICS Security",
       "Python"
     ],
@@ -45,12 +189,12 @@
       <h2>Engineering Work</h2>
       <ul>
         <li>
- 	 <a href="https://github.com/edwrdsr/mcp-auditor"><strong>MCP Security &amp; Permission Auditor</strong></a><br>
-  	Python CLI and GitHub Action that scans MCP server configs for hardcoded secrets, excessive permissions, and unpinned execution.
-	</li>
+          <a href="https://github.com/edwrdsr/mcp-auditor"><strong>MCP Security &amp; Permission Auditor</strong></a> <span class="tag">v1</span><br>
+          Python CLI and GitHub Action that scans MCP server configs for hardcoded secrets, excessive permissions, and unpinned execution.
+        </li>
         <li>
-          <strong>Grounded AI Vendor &amp; Evidence Reviewer</strong> <span class="tag">Planned</span><br>
-          Python and RAG pipeline that evaluates vendor AI security documentation against risk checklists with strict JSON citations and zero-hallucination guardrails.
+          <strong>Grounded AI Vendor &amp; Evidence Reviewer</strong> <span class="tag">In Progress</span><br>
+          Python and RAG pipeline that evaluates vendor AI security documentation against risk checklists with strict JSON citations, policy-as-code checks, and insufficient-evidence guardrails.
         </li>
         <li>
           <strong>Automated Agent Red-Team &amp; Regression Suite</strong> <span class="tag">Planned</span><br>
@@ -61,27 +205,29 @@
 
     <section id="writing">
       <h2>Writing</h2>
-      <li>
-        <a href="/writing/static-reviews-cant-govern-dynamic-ai-dependencies.html"><strong>Static Reviews Can't Govern Dynamic AI Dependencies</strong></a><br>
-        Why third-party AI drift breaks annual security questionnaires and requires continuous, pipeline-based verification.
-      </li>
       <ul>
-      <li>
-  	<a href="/writing/done-collecting-credentials.html"><strong>Done Collecting Credentials. Just Starting to Build.</strong></a><br>
-  	Why hands-on proof of work outperforms slow certifications in AI security.
-	</li>
         <li>
-  	<a href="/writing/security-is-the-bottleneck.html"><strong>Security Is the Bottleneck of the Agentic Economy</strong></a><br>
-  	Why deterministic containment—not model intelligence—gates enterprise agent adoption.
-	</li>
+          <a href="/writing/static-reviews-cant-govern-dynamic-ai-dependencies.html"><strong>Static Reviews Can't Govern Dynamic AI Dependencies</strong></a><br>
+          Why model and dependency drift breaks annual security questionnaires and requires continuous, pipeline-based verification.
+        </li>
+        <li>
+          <a href="/writing/done-collecting-credentials.html"><strong>Done Collecting Credentials. Just Starting to Build.</strong></a><br>
+          Why hands-on proof of work outperforms slow certifications in AI security.
+        </li>
+        <li>
+          <a href="/writing/security-is-the-bottleneck.html"><strong>Security Is the Bottleneck of the Agentic Economy</strong></a><br>
+          Why deterministic containment—not model intelligence—gates production agent adoption.
+        </li>
       </ul>
     </section>
   </main>
 
   <footer>
-  <p class="contact-note">If you're tackling hard problems in AI security, containment, or critical infrastructure, feel free to reach out.</p>
-  <a href="https://github.com/edwrdsr">GitHub</a>
-  <a href="mailto:richard@edwrdsr.com">richard@edwrdsr.com</a>
+    <p class="contact-note">If you're tackling hard problems in AI security, containment, or critical infrastructure, feel free to reach out.</p>
+    <div class="footer-links">
+      <a href="https://github.com/edwrdsr">GitHub</a>
+      <a href="mailto:richard@edwrdsr.com">richard@edwrdsr.com</a>
+    </div>
   </footer>
 
 </body>
